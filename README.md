@@ -1,3 +1,5 @@
+# 👩🏻‍💻 Johann Hummig
+
 **`Desenvolvedor Front End`**
 | HTML | CSS | JS | React | TypeScript | Claude 
 
